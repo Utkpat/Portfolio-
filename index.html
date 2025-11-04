@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Utkarsh • Home</title>
+	<meta name="description" content="Landing page for Utkarsh's portfolio." />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E🚀%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+	<div class="site-bg" aria-hidden="true">
+		<div class="bg-layer grid"></div>
+		<div class="bg-layer blobs"></div>
+		<div class="bg-layer glow"></div>
+	</div>
+	<header class="site-header" data-reveal>
+		<nav class="nav">
+			<a class="brand" href="index.html">Utkarsh</a>
+			<div class="actions">
+				<button id="themeToggle" class="btn-ghost" aria-label="Toggle color theme">🌙</button>
+				<a href="portfolio.html" class="btn-primary">View Portfolio</a>
+			</div>
+		</nav>
+	</header>
+
+	<main>
+		<section class="hero section">
+			<div class="hero-content container" data-reveal>
+				<p class="eyebrow">Welcome</p>
+				<h1 class="landing-title">Utkarsh's <span class="grad">Portfolio</span></h1>
+				<p class="lead">Explore projects, achievements, and skills in a clean, professional interface.</p>
+				<div class="hero-cta">
+					<a href="portfolio.html" class="btn-primary">View Portfolio</a>
+					<a href="mailto:uvpatil2005@gmail.com" class="btn-ghost">Contact</a>
+				</div>
+			</div>
+			<div class="hero-bg" aria-hidden="true"></div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>© <span id="year"></span> Utkarsh • Built with HTML, CSS, and JS</p>
+		</div>
+	</footer>
+
+	<button class="back-to-top" aria-label="Back to top">▲</button>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
+

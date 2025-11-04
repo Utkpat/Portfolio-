@@ -1,0 +1,993 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Utkarsh • Portfolio</title>
+	<meta name="description" content="Portfolio of Utkarsh — CS & Business Systems Engineering (B.Tech) student." />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E🚀%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+	<div class="site-bg" aria-hidden="true">
+		<div class="bg-layer grid"></div>
+		<div class="bg-layer blobs"></div>
+		<div class="bg-layer glow"></div>
+	</div>
+	<header class="site-header" data-reveal>
+		<nav class="nav">
+			<a class="brand" href="#home">Utkarsh</a>
+			<button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+				<span></span><span></span><span></span>
+			</button>
+			<ul class="nav-links">
+				<li><a href="#home">Home</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#skills">Skills</a></li>
+				<li><a href="#achievements">Achievements</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#academics">Academics</a></li>
+				<li><a href="#activities">Activities</a></li>
+				<li><a href="#resume">Resume</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+			<div class="actions">
+				<button id="themeToggle" class="btn-ghost" aria-label="Toggle color theme">🌙</button>
+				<button id="presentToggle" class="btn-ghost" aria-label="Open presentation">Present</button>
+				<a href="#projects" class="btn-primary">View Projects</a>
+			</div>
+		</nav>
+	</header>
+
+	<main>
+		<section id="home" class="hero section">
+			<div class="hero-content container" data-reveal>
+				<div class="hero-photo">
+					<img src="Utkarsh's photo.jpg" 
+						 alt="Utkarsh - Professional headshot" 
+						 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+					<div class="photo-placeholder" style="display: none; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--primary), var(--accent)); color: #0b0f17; font-weight: 700; font-size: 2rem;">
+						U
+					</div>
+				</div>
+				<p class="eyebrow">Computer Science & Business Systems</p>
+				<h1>Hi, I'm <span class="grad">Utkarsh</span></h1>
+				<p class="lead">3rd-year B.Tech student passionate about technology, innovation, and leadership.</p>
+				<div class="hero-cta">
+					<a href="#projects" class="btn-primary">View Projects</a>
+					<a href="#about" class="btn-ghost">About Me</a>
+				</div>
+				<ul class="quick-stats">
+					<li><strong>8.2</strong><span>CGPA</span></li>
+					<li><strong>2+</strong><span>Projects</span></li>
+					<li><strong>3</strong><span>Languages</span></li>
+				</ul>
+			</div>
+			<div class="hero-bg" aria-hidden="true"></div>
+		</section>
+
+		<section id="about" class="section">
+			<div class="container grid-2">
+				<div class="card glass" data-reveal>
+					<h2>About Me</h2>
+					<p>I am a Computer Science Engineering student with a strong passion for technology, innovation, and leadership. I actively participate in technical events, project development, and extracurricular activities, with experience in both event management and teamwork.</p>
+					<div class="info-list">
+						<div><span class="label">Department</span><span>CS & Business Systems (B.Tech)</span></div>
+						<div><span class="label">Year</span><span>3rd Year</span></div>
+						<div><span class="label">Email</span><a href="mailto:uvpatil2005@gmail.com">uvpatil2005@gmail.com</a></div>
+						<div><span class="label">LinkedIn</span><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/utkarsh-patil-70461428b">linkedin.com/in/utkarsh-patil-70461428b</a></div>
+					</div>
+				</div>
+				<div class="card glass" data-reveal>
+					<h2>Mission</h2>
+					<p>To apply my technical and leadership skills to create impactful projects and grow as a professional in the field of Computer Science and Technology.</p>
+					<div class="organization-badge">
+						<img src="gfg logo.jpeg" alt="GeeksforGeeks Logo" class="org-logo">
+						<span class="org-text">GeeksforGeeks College Chapter</span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="skills" class="section alt has-divider">
+			<div class="container" data-reveal>
+				<div class="section-header">
+					<h2>Technical Skills & Expertise</h2>
+					<p class="section-subtitle">Comprehensive skill set spanning programming, tools, and domain knowledge</p>
+				</div>
+				<div class="skills-container">
+					<div class="skill-category">
+						<div class="category-header">
+							<div class="category-icon">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Programming Languages</h3>
+						</div>
+						<div class="skill-items">
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>C Programming</h4>
+									<p>System programming and algorithms</p>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>C++</h4>
+									<p>Object-oriented programming and DSA</p>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>JavaScript</h4>
+									<p>Web development and dynamic programming</p>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>Python</h4>
+									<p>Data science and automation basics</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="skill-category">
+						<div class="category-header">
+							<div class="category-icon">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Tools & Technologies</h3>
+						</div>
+						<div class="skill-items">
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>Git Version Control</h4>
+									<p>Code management and collaboration</p>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>MongoDB</h4>
+									<p>NoSQL database management</p>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>Google Suite</h4>
+									<p>Productivity and collaboration tools</p>
+						</div>
+					</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>MS Excel</h4>
+									<p>Data analysis and spreadsheet management</p>
+						</div>
+					</div>
+						</div>
+					</div>
+					
+					<div class="skill-category">
+						<div class="category-header">
+							<div class="category-icon">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+						<h3>Domain Expertise</h3>
+						</div>
+						<div class="skill-items">
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>Data Structures & Algorithms</h4>
+									<p>Problem-solving and optimization</p>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>Web Development</h4>
+									<p>Full-stack development and design</p>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>Digital Design</h4>
+									<p>Logic design and circuit analysis</p>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>Computer Organization</h4>
+									<p>System architecture and hardware</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="skill-category">
+						<div class="category-header">
+							<div class="category-icon">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Languages</h3>
+						</div>
+						<div class="skill-items">
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>English</h4>
+									<p>Professional communication</p>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>Hindi</h4>
+									<p>Native language proficiency</p>
+								</div>
+							</div>
+							<div class="skill-item">
+								<div class="skill-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="skill-content">
+									<h4>Marathi</h4>
+									<p>Regional language fluency</p>
+						</div>
+					</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="achievements" class="section has-divider">
+			<div class="container" data-reveal>
+				<div class="section-header">
+				<h2>Achievements & Awards</h2>
+					<p class="section-subtitle">Recognized for leadership, innovation, and excellence</p>
+				</div>
+				<div class="achievements-grid">
+					<div class="achievement-card">
+						<div class="achievement-icon">
+							<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="achievement-content">
+							<h3>President at TecHawks</h3>
+							<p>Leading the TecHawks technical club, organizing events and fostering innovation in technology.</p>
+							<div class="achievement-tags">
+								<span class="tag leadership">Leadership</span>
+								<span class="tag tech">Team Building</span>
+							</div>
+						</div>
+					</div>
+					
+					<div class="achievement-card">
+						<div class="achievement-icon">
+							<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="achievement-content">
+						<h3>Captain, College Football Team</h3>
+							<p>Led college football team; district player from Pune.</p>
+							<div class="achievement-tags">
+								<span class="tag leadership">Leadership</span>
+								<span class="tag sports">Sports</span>
+							</div>
+						</div>
+					</div>
+					
+					<div class="achievement-card">
+						<div class="achievement-icon">
+							<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								<path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								<path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="achievement-content">
+						<h3>Organized Startup Expo (VR)</h3>
+						<p>Planned and executed a VR-focused startup expo with innovation-centric theme.</p>
+							<div class="achievement-tags">
+								<span class="tag innovation">Innovation</span>
+								<span class="tag event">Event Management</span>
+							</div>
+						</div>
+					</div>
+					
+					<div class="achievement-card">
+						<div class="achievement-icon">
+							<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								<path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="achievement-content">
+							<h3>GfG Club Event Management</h3>
+							<p>Core team for GeeksforGeeks College Chapter activities.</p>
+							<div class="achievement-tags">
+								<span class="tag tech">Technology</span>
+								<span class="tag community">Community</span>
+							</div>
+						</div>
+					</div>
+					
+					<div class="achievement-card">
+						<div class="achievement-icon">
+							<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								<circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								<path d="M23 21V19C23 18.1645 22.7155 17.3541 22.2094 16.6977C21.7033 16.0413 20.9999 15.5717 20.2 15.35" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								<path d="M16 3.13C16.8604 3.35031 17.623 3.85071 18.1676 4.55232C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89317 18.7122 8.75608 18.1676 9.45768C17.623 10.1593 16.8604 10.6597 16 10.88" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="achievement-content">
+						<h3>Organized Junior College Fest</h3>
+						<p>Managed end-to-end event operations and team coordination.</p>
+							<div class="achievement-tags">
+								<span class="tag management">Management</span>
+								<span class="tag teamwork">Teamwork</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="academics" class="section alt has-divider">
+			<div class="container" data-reveal>
+				<div class="section-header">
+					<h2>Academic Performance</h2>
+					<p class="section-subtitle">Consistent academic excellence across all levels</p>
+				</div>
+				<div class="academics-grid">
+					<div class="academic-card">
+						<div class="academic-icon">
+							<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="academic-content">
+					<h3>10th Standard</h3>
+							<div class="grade-display">
+								<span class="grade">89.2%</span>
+							</div>
+							<p>Secondary School Certificate</p>
+						</div>
+					</div>
+					
+					<div class="academic-card">
+						<div class="academic-icon">
+							<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+				</div>
+						<div class="academic-content">
+					<h3>12th Standard</h3>
+							<div class="grade-display">
+								<span class="grade">63.33%</span>
+							</div>
+							<p>Higher Secondary Certificate</p>
+						</div>
+					</div>
+					
+					<div class="academic-card featured">
+						<div class="academic-icon">
+							<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="academic-content">
+							<h3>B.Tech (Current)</h3>
+							<div class="grade-display">
+								<span class="grade">8.2 CGPA</span>
+							</div>
+							<p>CS & Business Systems Engineering</p>
+							<p class="institute">JSPM's RSCOE</p>
+						</div>
+				</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="projects" class="section has-divider">
+			<div class="container" data-reveal>
+				<div class="section-header">
+					<h2>Projects</h2>
+					<div class="filters" role="tablist" aria-label="Project filters">
+						<button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+						<button class="filter" data-filter="personal" role="tab">Personal</button>
+						<button class="filter" data-filter="academic" role="tab">Academic</button>
+					</div>
+				</div>
+				<div class="projects-grid">
+					<article class="project-card" data-type="academic">
+						<div class="project-badge">SIH 2025</div>
+						<h3>Project Certivipe</h3>
+						<p>A comprehensive platform for secure data wiping from digital storage devices, ensuring complete data removal before disposal or resale.</p>
+						<ul class="tech">
+							<li>Data Security</li><li>E-waste Management</li><li>Digital Forensics</li><li>Cybersecurity</li>
+						</ul>
+						<div class="project-actions">
+							<button class="btn-primary" data-open="sih">Details</button>
+						</div>
+					</article>
+					<article class="project-card" data-type="personal">
+						<div class="project-badge">Completed</div>
+						<h3>Grocify – Grocery Management</h3>
+						<p>A full-stack web app to manage grocery inventory, billing, and user accounts.</p>
+						<ul class="tech">
+							<li>JavaScript</li><li>HTML</li><li>CSS</li><li>MongoDB</li>
+						</ul>
+						<div class="project-actions">
+							<a class="btn-ghost" target="_blank" rel="noopener" href="https://github.com/Utkpat/Grocify">Source</a>
+							<button class="btn-primary" data-open="grocify">Details</button>
+						</div>
+					</article>
+					<article class="project-card" data-type="academic">
+						<div class="project-badge alt">Ongoing</div>
+						<h3>Smart Helmet</h3>
+						<p>Helmet projecting directions with survey-based market research. Concept model.</p>
+						<ul class="tech">
+							<li>Arduino</li><li>Sensors</li>
+						</ul>
+						<div class="project-actions">
+							<button class="btn-primary" data-open="helmet">Details</button>
+						</div>
+					</article>
+				</div>
+			</div>
+			<div class="modal" id="modal-grocify" role="dialog" aria-modal="true" aria-labelledby="modal-grocify-title" hidden>
+				<div class="modal-content">
+					<button class="modal-close" aria-label="Close">×</button>
+					<h3 id="modal-grocify-title">Grocify — Grocery Management Software</h3>
+					<p>Inventory, billing, users; built with JavaScript, HTML, CSS, and MongoDB.</p>
+					<a class="btn-primary" target="_blank" rel="noopener" href="https://github.com/Utkpat/Grocify">View on GitHub</a>
+				</div>
+			</div>
+			<div class="modal" id="modal-helmet" role="dialog" aria-modal="true" aria-labelledby="modal-helmet-title" hidden>
+				<div class="modal-content">
+					<button class="modal-close" aria-label="Close">×</button>
+					<h3 id="modal-helmet-title">Smart Helmet</h3>
+					<p>Conceptual model projecting directions; includes survey-based research.</p>
+				</div>
+			</div>
+			<div class="modal" id="modal-sih" role="dialog" aria-modal="true" aria-labelledby="modal-sih-title" hidden>
+				<div class="modal-content">
+					<button class="modal-close" aria-label="Close">×</button>
+					<h3 id="modal-sih-title">Project Certivipe - SIH 2025</h3>
+					<div class="project-details">
+						<h4>Problem Statement</h4>
+						<p>In today's digital world, millions of IT assets such as laptops, desktops, hard drives, and mobile devices are recycled or resold every year. However, most of these devices still contain sensitive personal or organizational data even after a basic reset. Improper data wiping increases the risk of data theft, identity fraud, and cybercrime. Many existing methods are either complex, time-consuming, or unreliable for users and organizations.</p>
+						
+						<h4>Solution</h4>
+						<p>Our project provides a reliable platform that ensures complete and irreversible removal of data from digital storage devices before disposal, resale, or reuse. It offers a secure process that follows internationally accepted sanitization standards. The system is designed to be simple, efficient, and trusted by both individuals and organizations, enabling safe digital recycling and promoting responsible e-waste management.</p>
+						
+						<h4>Key Features</h4>
+						<ul>
+							<li>Complete data sanitization following international standards</li>
+							<li>User-friendly interface for both individuals and organizations</li>
+							<li>Secure and reliable data wiping process</li>
+							<li>Support for multiple device types and storage media</li>
+							<li>Certification and verification of data removal</li>
+						</ul>
+						
+						<h4>Impact</h4>
+						<p>This platform addresses critical cybersecurity concerns in e-waste management, ensuring data privacy and security while promoting responsible digital recycling practices.</p>
+						
+						<h4>Project Demo</h4>
+						<p>Watch our project demonstration video to see the platform in action:</p>
+						<div class="video-container">
+							<a href="https://youtu.be/qunP6AIRgnE?si=38OSue-uuMgo9lpW" target="_blank" rel="noopener" class="btn-primary video-link">
+								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M8 5V19L19 12L8 5Z" fill="currentColor"/>
+								</svg>
+								Watch Project Explanation 
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="certifications" class="section alt has-divider">
+			<div class="container" data-reveal>
+				<h2>Certifications / MOOCs</h2>
+				<div class="certificates-grid">
+					<div class="certificate-card">
+						<div class="certificate-icon">
+							<svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="certificate-content">
+							<h3>MongoDB Certification</h3>
+							<p>Database technology expertise</p>
+							<button class="btn-ghost certificate-btn" data-open="cert-mongodb">View Certificate</button>
+						</div>
+					</div>
+					
+					<div class="certificate-card">
+						<div class="certificate-icon">
+							<svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="certificate-content">
+							<h3>Generative AI</h3>
+							<p>AI/ML knowledge and applications</p>
+							<button class="btn-ghost certificate-btn" data-open="cert-ai">View Certificate</button>
+						</div>
+					</div>
+					
+					<div class="certificate-card">
+						<div class="certificate-icon">
+							<svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="certificate-content">
+							<h3>Managerial Skills for</h3>
+							<p>Interpersonal Dynamics</p>
+							<button class="btn-ghost certificate-btn" data-open="cert-managerial">View Certificate</button>
+						</div>
+					</div>
+					
+					<div class="certificate-card">
+						<div class="certificate-icon">
+							<svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+							</svg>
+						</div>
+						<div class="certificate-content">
+							<h3>DSA with C++</h3>
+							<p>PW Skills (Rahul Garg Sir)</p>
+							<button class="btn-ghost certificate-btn" data-open="cert-dsa">View Certificate</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="activities" class="section has-divider">
+			<div class="container" data-reveal>
+				<div class="section-header">
+					<h2>Activities & Involvement</h2>
+					<p class="section-subtitle">Balanced development through co-curricular and extra-curricular engagement</p>
+				</div>
+				<div class="activities-grid">
+					<div class="activity-category">
+						<div class="category-header">
+							<div class="category-icon">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Co-curricular</h3>
+						</div>
+						<div class="activity-list">
+							<div class="activity-item">
+								<div class="activity-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="activity-content">
+									<h4>Organized Startup Expo (Innovation & VR)</h4>
+									<p>Led innovation-focused startup exhibition</p>
+								</div>
+							</div>
+							<div class="activity-item">
+								<div class="activity-icon gfg-icon">
+									<img src="gfg logo.jpeg" alt="GfG Logo" class="activity-logo">
+								</div>
+								<div class="activity-content">
+									<h4>Managed GeeksforGeeks College Events</h4>
+									<p>Core team member for technical community events</p>
+								</div>
+							</div>
+							<div class="activity-item">
+								<div class="activity-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="activity-content">
+									<h4>President of TecHawks</h4>
+									<p>Leading technical club and fostering innovation</p>
+								</div>
+							</div>
+							<div class="activity-item">
+								<div class="activity-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="activity-content">
+									<h4>Technical Seminars & Sessions</h4>
+									<p>Active participation in learning opportunities</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="activity-category">
+						<div class="category-header">
+							<div class="category-icon">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Extra-curricular</h3>
+						</div>
+						<div class="activity-list">
+							<div class="activity-item">
+								<div class="activity-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="activity-content">
+									<h4>Football Team Captain</h4>
+									<p>Leading college football team with excellence</p>
+								</div>
+							</div>
+							<div class="activity-item">
+								<div class="activity-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="activity-content">
+									<h4>Pune District Football Player</h4>
+									<p>Representing district at competitive level</p>
+								</div>
+							</div>
+							<div class="activity-item">
+								<div class="activity-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="activity-content">
+									<h4>Leadership in Events & Projects</h4>
+									<p>Taking initiative in various college activities</p>
+								</div>
+							</div>
+							<div class="activity-item">
+								<div class="activity-icon">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+								</div>
+								<div class="activity-content">
+									<h4>Cultural Fest Participation</h4>
+									<p>Active involvement in college cultural events</p>
+								</div>
+							</div>
+						</div>
+				</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="resume" class="section alt has-divider">
+			<div class="container" data-reveal>
+				<h2>Resume</h2>
+				<div class="card glass">
+					<div class="resume-content">
+						<div class="resume-preview">
+							<div class="resume-icon">
+								<svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.89 22 5.99 22H18C19.1 22 20 21.1 20 20V8L14 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<path d="M14 2V8H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<path d="M16 13H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<path d="M16 17H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<path d="M10 9H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Download My Resume</h3>
+							<p>Get a comprehensive overview of my education, skills, projects, and achievements in PDF format.</p>
+							<div class="resume-actions">
+								<a href="Utkarsh's Resume.pdf" target="_blank" rel="noopener" class="btn-primary">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<polyline points="7,10 12,15 17,10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<line x1="12" y1="15" x2="12" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+									View Resume
+								</a>
+								<a href="Utkarsh's Resume.pdf" download="Utkarsh_Patil_Resume.pdf" class="btn-ghost">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<polyline points="7,10 12,15 17,10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<line x1="12" y1="15" x2="12" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+									Download PDF
+								</a>
+							</div>
+						</div>
+						<div class="resume-highlights">
+							<h4>Resume Highlights</h4>
+							<ul class="list">
+								<li>3rd Year CS & Business Systems Engineering</li>
+								<li>8.2 CGPA with strong academic performance</li>
+								<li>Leadership roles in college activities</li>
+								<li>Technical projects and certifications</li>
+								<li>Football team captain and district player</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="section alt has-divider">
+			<div class="container" data-reveal>
+				<h2>Contact</h2>
+				<div class="contact-simple">
+					<div class="contact-info">
+						<h3>Get in Touch</h3>
+						<p>Ready to collaborate or have a question? Feel free to reach out to me directly via email.</p>
+						
+						<div class="contact-actions">
+							<a class="btn-primary" href="mailto:uvpatil2005@gmail.com?subject=Hello from Portfolio&body=Hi Utkarsh,%0D%0A%0D%0AI came across your portfolio and would like to connect.%0D%0A%0D%0A">
+								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									<polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+								Send Email
+							</a>
+							
+							<div class="contact-details">
+								<div class="contact-item">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+										<polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+									</svg>
+									<span>uvpatil2005@gmail.com</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>© <span id="year"></span> Utkarsh • Built with HTML, CSS, and JS</p>
+		</div>
+	</footer>
+
+	<!-- Presentation Overlay -->
+	<div class="presenter" id="presenter" hidden>
+		<div class="presenter-backdrop"></div>
+		<div class="presenter-stage" role="dialog" aria-modal="true" aria-label="Presentation">
+			<div class="slide" data-title="Welcome">
+				<h2>Utkarsh — Portfolio</h2>
+				<p class="muted">CS & Business Systems • 3rd Year • 8.2 CGPA</p>
+			</div>
+			<div class="slide" data-title="About">
+				<h2>About Me</h2>
+				<p>I am a Computer Science Engineering student passionate about technology, innovation, and leadership.</p>
+				<ul>
+					<li>Department: CS & Business Systems (B.Tech)</li>
+					<li>Year: 3rd Year</li>
+					<li>Email: uvpatil2005@gmail.com</li>
+				</ul>
+			</div>
+			<div class="slide" data-title="Skills">
+				<h2>Technical Skills</h2>
+				<p><strong>Programming:</strong> C, C++, Python (basic), JavaScript</p>
+				<p><strong>Tools:</strong> Git, MongoDB, Google Suite, MS Excel</p>
+				<p><strong>Domains:</strong> DSA, Digital Design, COA, Web Dev</p>
+			</div>
+			<div class="slide" data-title="Projects">
+				<h2>Projects</h2>
+				<ul>
+					<li><strong>Project Certivipe</strong> — SIH 2024 project for secure data wiping</li>
+					<li><strong>Grocify</strong> — Inventory, billing, user accounts</li>
+					<li><strong>Smart Helmet</strong> — Concept with navigation projection</li>
+				</ul>
+			</div>
+			<div class="slide" data-title="Achievements">
+				<h2>Achievements</h2>
+				<ul>
+					<li>President at TecHawks</li>
+					<li>Captain, College Football Team (Pune District)</li>
+					<li>Organized Startup Expo (VR)</li>
+					<li>GfG Club Event Management</li>
+				</ul>
+			</div>
+			<div class="slide" data-title="Certifications">
+				<h2>Certifications</h2>
+				<ul>
+					<li>MongoDB Certification</li>
+					<li>Generative AI</li>
+					<li>Managerial Skills for Interpersonal Dynamics</li>
+					<li>DSA with C++ — PW Skills</li>
+				</ul>
+			</div>
+			<div class="slide" data-title="Resume">
+				<h2>Resume</h2>
+				<p>Download my comprehensive resume in PDF format</p>
+				<ul>
+					<li>Education: CS & Business Systems (3rd Year)</li>
+					<li>CGPA: 8.2</li>
+					<li>Leadership: Football Captain, Event Organizer</li>
+					<li>Projects: Grocify, Smart Helmet</li>
+					<li>Skills: C, C++, Python, JavaScript</li>
+				</ul>
+			</div>
+			<div class="slide" data-title="Contact">
+				<h2>Contact</h2>
+				<p>Email: uvpatil2005@gmail.com</p>
+				<p>LinkedIn: linkedin.com/in/utkarsh-patil-70461428b</p>
+			</div>
+			<div class="presenter-controls">
+				<button class="presenter-btn" data-action="prev" aria-label="Previous slide">⟨</button>
+				<div class="presenter-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div class="bar"></div></div>
+				<button class="presenter-btn" data-action="next" aria-label="Next slide">⟩</button>
+				<button class="presenter-btn close" data-action="close" aria-label="Close presentation">✕</button>
+			</div>
+		</div>
+	</div>
+
+	<!-- Certificate Modals -->
+	<div class="modal" id="modal-cert-mongodb" role="dialog" aria-modal="true" aria-labelledby="modal-cert-mongodb-title" hidden>
+		<div class="modal-content">
+			<button class="modal-close" aria-label="Close">×</button>
+			<h3 id="modal-cert-mongodb-title">MongoDB Certification</h3>
+			<div class="certificate-display">
+				<img src="mongodb certifi utk_page-0001.jpg" alt="MongoDB Certification - Introduction to MongoDB (For Students) - Utkarsh Patil" class="certificate-image">
+			</div>
+		</div>
+	</div>
+	
+	<div class="modal" id="modal-cert-ai" role="dialog" aria-modal="true" aria-labelledby="modal-cert-ai-title" hidden>
+		<div class="modal-content">
+			<button class="modal-close" aria-label="Close">×</button>
+			<h3 id="modal-cert-ai-title">Generative AI Certification</h3>
+			<div class="certificate-display">
+				<p>Certificate image will be displayed here. Please add your Generative AI certificate image.</p>
+				<div class="certificate-placeholder">
+					<svg width="100" height="100" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+					</svg>
+					<p>Generative AI Certificate</p>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="modal" id="modal-cert-managerial" role="dialog" aria-modal="true" aria-labelledby="modal-cert-managerial-title" hidden>
+		<div class="modal-content">
+			<button class="modal-close" aria-label="Close">×</button>
+			<h3 id="modal-cert-managerial-title">Managerial Skills Certification</h3>
+			<div class="certificate-display">
+				<p>Certificate image will be displayed here. Please add your Managerial Skills certificate image.</p>
+				<div class="certificate-placeholder">
+					<svg width="100" height="100" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+					</svg>
+					<p>Managerial Skills Certificate</p>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="modal" id="modal-cert-dsa" role="dialog" aria-modal="true" aria-labelledby="modal-cert-dsa-title" hidden>
+		<div class="modal-content">
+			<button class="modal-close" aria-label="Close">×</button>
+			<h3 id="modal-cert-dsa-title">DSA with C++ Certification</h3>
+			<div class="certificate-display">
+				<p>Certificate image will be displayed here. Please add your DSA with C++ certificate image.</p>
+				<div class="certificate-placeholder">
+					<svg width="100" height="100" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+					</svg>
+					<p>DSA with C++ Certificate</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<button class="back-to-top" aria-label="Back to top">▲</button>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
+
